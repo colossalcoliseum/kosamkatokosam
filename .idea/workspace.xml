@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="ba7c1156-9287-48bc-a6f9-8f7c2dc46a34" name="Changes" comment="added .gitignore.txt">
+      <change afterPath="$PROJECT_DIR$/keight/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/keight/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/keight/src/Exercise.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/keight/src/MatrixNumbers.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/keight/src/ProgressReview.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/keight/src/ProgressReviewPt2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/keight/src/TelerikHW.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/keight/src/TeoplitzMatrix.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/keight/src/Test.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "colossalcoliseum"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/colossalcoliseum/kosamkatokosam.git",
+    "accountId": "e2e0577c-9d4e-4102-bb96-4a33a01fce54"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3N7BCLhStcgyqELb33aPzwS6ZRo" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ba7c1156-9287-48bc-a6f9-8f7c2dc46a34" name="Changes" comment="" />
+      <created>1796588096942</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796588096942</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="added .gitignore.txt" />
+    <option name="LAST_COMMIT_MESSAGE" value="added .gitignore.txt" />
+  </component>
+</project>
