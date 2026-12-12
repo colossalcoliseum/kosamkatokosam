@@ -6,5 +6,6 @@ public class Main {
         System.out.println("Hello Git!");
 
         System.out.println("Now I can modify the remote copy of the repository.");
+        System.out.println("Now I add new line");
     }
 }
